@@ -1,0 +1,123 @@
+:root {
+  --mmcp-primary: #C60B0C;
+  --mmcp-primary-dark: #990809;
+  --mmcp-black: #050505;
+  --mmcp-charcoal: #2B2B2B;
+  --mmcp-light: #EEF2F4;
+  --mmcp-grey: #A6A7A7;
+
+  --ion-color-primary: #C60B0C;
+  --ion-color-primary-rgb: 198, 11, 12;
+  --ion-color-primary-contrast: #FFFFFF;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #AE0A0B;
+  --ion-color-primary-tint: #CC2324;
+
+  --ion-color-dark: #050505;
+  --ion-color-medium: #A6A7A7;
+  --ion-color-light: #EEF2F4;
+
+  --core-header-toolbar-background: #FFFFFF;
+  --core-header-toolbar-color: #050505;
+}
+
+/* Main buttons */
+ion-button,
+.button,
+button {
+  --background: #C60B0C;
+  --color: #FFFFFF;
+  --border-radius: 10px;
+  font-weight: 600;
+}
+
+/* Button hover/active effect */
+ion-button:hover,
+.button:hover,
+button:hover {
+  --background: #990809;
+}
+
+/* Outline / secondary buttons */
+ion-button.button-outline,
+.secondary-button {
+  --background: #FFFFFF;
+  --color: #C60B0C;
+  --border-color: #C60B0C;
+  --border-width: 1.5px;
+  --border-style: solid;
+}
+
+/* Selected tabs and active navigation */
+ion-tab-button.tab-selected,
+ion-tab-button[aria-selected="true"] {
+  color: #C60B0C;
+}
+
+ion-tab-button.tab-selected ion-icon,
+ion-tab-button[aria-selected="true"] ion-icon {
+  color: #C60B0C;
+}
+
+/* Bottom tab active underline / highlight */
+core-tabs-outlet ion-tab-bar ion-tab-button.tab-selected {
+  color: #C60B0C;
+}
+
+/* Badges / notification bubbles */
+ion-badge,
+.badge {
+  --background: #C60B0C;
+  --color: #FFFFFF;
+}
+
+/* Links */
+a {
+  color: #C60B0C;
+}
+
+/* Icons that use primary color */
+.text-primary,
+.color-primary {
+  color: #C60B0C !important;
+}
+
+/* Cards and panels */
+ion-card,
+.card {
+  --background: #FFFFFF;
+  border: 1px solid #EEF2F4;
+  border-radius: 12px;
+}
+
+/* Inputs / search boxes */
+ion-input,
+input,
+textarea,
+select {
+  --highlight-color-focused: #C60B0C;
+}
+
+/* Checkbox and radio selected color */
+ion-checkbox,
+ion-radio {
+  --color-checked: #C60B0C;
+}
+
+/* Progress bars */
+ion-progress-bar {
+  --progress-background: #C60B0C;
+}
+
+/* Toolbar/header */
+ion-toolbar {
+  --background: #FFFFFF;
+  --color: #050505;
+}
+
+/* Optional: make active menu items red */
+.item-current,
+.active,
+.selected {
+  color: #C60B0C;
+}
